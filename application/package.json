@@ -1,0 +1,11 @@
+{
+  "name": "ssrf-defended",
+  "version": "1.0.0",
+  "description": "SSRF lab defended server",
+  "main": "server_defended.js",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2"
+  }
+}
